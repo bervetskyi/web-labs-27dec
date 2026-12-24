@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2ff;
+    color: #1e293b;
+    margin: 0px;
+    padding: 24px 16px;
+    line-height: 1.6;
+}
+
+header {
+    max-width: 900px;
+    margin: 0 auto 24px;
+    padding: 24px;
+    background: #2563eb;
+    color: white;
+    text-align: center;
+    border-radius: 16px;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.card {
+    padding: 20px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+footer {
+    max-width: 900px;
+    margin: 24px auto 0;
+    padding: 16px;
+    text-align: center;
+    color: #64748b;
+}
+
+h1 {
+    margin: 0 0 8px;
+}
+
+h2 {
+    margin: 0 0 12px;
+    color: #1d4ed8;
+}
+
+#skills {
+    border-left: 4px solid #2563eb;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+a[href^="mailto:"] {
+    font-weight: bold;
+}
+
+a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+a:focus {
+    outline: 2px solid #93c5fd;
+    outline-offset: 2px;
+}
+
+.card:first-child {
+    grid-column: 1 / -1;
+}
+
+@media (max-width: 700px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
