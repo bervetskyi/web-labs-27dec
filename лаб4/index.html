@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моє резюме</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        address {
+            font-style: normal;
+        }
+    </style>
+</head>    
+<body> 
+    <header>
+        <h1 style="letter-spacing: 1px;">Бервецький Андрій</h1>
+        <p>Студент групи КБ-301</p>
+        <p id="greeting"></p>
+        <button id="theme-btn" type="button">Темна тема</button>
+    </header>
+    <main>
+        <section class="card">
+            <h2>Про мене</h2>
+            <p>Студент НУЛП, спеціальність "Кібербезпека та захист інформації". Цікавлюся веброзробкою, вивчаю HTML, CSS, JavaScript і React.</p>
+        </section>
+        <section class="card">
+            <h2>Досвід</h2>
+            <ul>
+                <li>Досвіду роботи поки немає.</li>
+                <li>Навчальні проєкти: Розробка базових програм на Python, виконання лабораторних з вебпрограмування.</li>
+            </ul>
+        </section>
+        <section class="card">
+            <h2>Освіта</h2>
+            <ul><li>НУЛП, КБ ЗІ, група КБ-301, 3 курс.</li></ul>
+        </section>
+        <section class="card">
+            <h2>Курси</h2>
+            <ul>
+                <li>Prometheus — «Безпека в інтернеті під час війни: практичний курс» (2026)</li>
+            </ul>
+        </section>
+        <section class="card" id="skills">
+            <h2>Навички</h2>
+            <ul><li>Python (базово), HTML (базово), CSS (базово), VS Code, Git.</li></ul>
+        </section>
+        <div id="contact-modal" class="modal">
+    <div class="modal-box">
+        <div class="modal-head">
+            <h2>Зворотний зв'язок</h2>
+            <button type="button" id="close-modal">Закрити</button>
+        </div>
+        <form id="contact-form" action="https://formspree.io/f/xppronaj" method="POST" novalidate>
+            <label for="name">Ім'я</label>
+            <input type="text" id="name" name="name" placeholder="Ваше ім'я">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com">
+
+            <label for="phone">Телефон</label>
+            <input type="tel" id="phone" name="phone" placeholder="+380...">
+
+            <label for="message">Повідомлення</label>
+            <textarea id="message" name="message" rows="4" placeholder="Ваше повідомлення"></textarea>
+
+            <button type="submit">Надіслати</button>
+        </form>
+        <p id="form-status"></p>
+    </div>
+</div>
+        <section class="card" id="reviews">
+        <h2>Відгуки</h2>
+        <div id="reviews-list">Завантаження...</div>
+    </section>
+    </main>
+    <footer>
+        <p>© 2026 Бервецький Андрій</p>
+        <p id="device-info"></p>
+    <address>
+        <a href="mailto:andrii.bervetskyi.kb.2023@lpnu.ua">Написати на пошту</a>
+    </address>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
